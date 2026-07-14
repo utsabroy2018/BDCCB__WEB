@@ -1,12 +1,12 @@
 {
   "name": "bdccbApp",
-  "version": "4.6.7",
+  "version": "4.6.9",
   "private": true,
   "scripts": {
     "android": "react-native run-android",
     "ios": "react-native run-ios",
     "lint": "eslint .",
-    "start": "react-native start",
+    "start": "node init && react-native start",
     "test": "jest"
   },
   "dependencies": {
